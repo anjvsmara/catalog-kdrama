@@ -1,0 +1,41 @@
+name: Build K-Drama catalogs
+on:
+  push:
+    branches: [testing]
+    paths:
+      - 'scripts/**'
+      - 'manifest.json'
+      - '.github/workflows/build.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '23 5,8,11,17,20,23 * * *'
+    - cron: '23 2,14 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: kdrama-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build latest
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: node scripts/build.mjs latest
+      - name: Build popular
+        if: github.event_name != 'schedule' || github.event.schedule == '23 2,14 * * *'
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: node scripts/build.mjs popular
+      - name: Publish changed JSON
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add catalog/series
+          git diff --cached --quiet || { git commit -m 'Refresh K-Drama catalogs'; git push; }
