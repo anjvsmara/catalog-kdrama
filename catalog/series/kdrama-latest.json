@@ -172,15 +172,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/5V7scQ0nVkNcz8dcHRfZIiHECcc.jpg"
     },
     {
-      "id": "tmdb:322052",
-      "type": "series",
-      "name": "Wintertime",
-      "poster": "https://image.tmdb.org/t/p/w500/6NLUre9zwm43d659sYCZs4AC0DV.jpg",
-      "description": "Seunghyeok and Ihyeon were once inseparable friends in high school who were clearly in love, yet neither could bring themselves to say the words outright. Then an irreversible choice led to a misunderstanding, and now, years later, they meet again. Driven purely by necessity, the two join as if entering a contract, yet their feelings have never changed. Can the two former friends put the past behind and move towards a new season in their relationship?",
-      "releaseInfo": "2026",
-      "background": "https://image.tmdb.org/t/p/w1280/5gB4CYt9LDJNiifDGVZs6Za5bLd.jpg"
-    },
-    {
       "id": "tmdb:279246",
       "type": "series",
       "name": "The Remarried Empress",
@@ -215,15 +206,6 @@
       "description": "Two detectives join forces when brutal murders and cryptic messages surface across borders — but the deadly truth lurks dangerously close.",
       "releaseInfo": "2026",
       "background": "https://image.tmdb.org/t/p/w1280/7ojpD6ARKYhRxnsjzMIrorOfj4T.jpg"
-    },
-    {
-      "id": "tmdb:322051",
-      "type": "series",
-      "name": "The Sound of Sugar Cubes",
-      "poster": "https://image.tmdb.org/t/p/w500/g93FD4IwGc5ZokStoc8cYC8fu55.jpg",
-      "description": "A high school boy who can hear the emotions and memories of others through sound tries to hide his unusual ability from the world. His encounter with a seemingly perfect idol trainee forces him to confront feelings he has long suppressed. As love, obsession, and emotional wounds intertwine, their relationship reveals the fragile boundary between salvation and destruction.",
-      "releaseInfo": "2026",
-      "background": "https://image.tmdb.org/t/p/w1280/bGveCIHFN2FZrn4OcXsHZiQrrgr.jpg"
     },
     {
       "id": "tmdb:293610",
@@ -262,15 +244,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/4vqJTCRzckYrsqqaXCiN1ObJBNL.jpg"
     },
     {
-      "id": "tmdb:318634",
-      "type": "series",
-      "name": "Twisted Tie",
-      "poster": "https://image.tmdb.org/t/p/w500/3Xl69rVjSgY9oDFkGnZhXUpdDgp.jpg",
-      "description": "A rookie falls for his intimidating boss after a stormy night together, but a rival's arrival turns their secret office romance into a tangled game.",
-      "releaseInfo": "2026",
-      "background": "https://image.tmdb.org/t/p/w1280/4AK4wvNoBtqkpJ7oC3EZlYn96td.jpg"
-    },
-    {
       "id": "tmdb:314939",
       "type": "series",
       "name": "A Love Other Than Yours",
@@ -289,15 +262,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/jseW3HucgNjN2CwJa3MiOlF4xMO.jpg"
     },
     {
-      "id": "tmdb:331516",
-      "type": "series",
-      "name": "CHIMHYANG: Scent of the Needle",
-      "poster": "https://image.tmdb.org/t/p/w500/pdCMPOybGkeGuMtwrjVCBubKb1F.jpg",
-      "description": "Chimhyang (針香), or Scent of the Needle, is an AI-generated cinematic Korean Boys' Love (BL) historical drama series. Produced by Late Blue Night, it features fictional AI-created characters like Han Seo-jin and Do-ha, following an intense, emotional relationship between a noble lord and a mysterious tailor.",
-      "releaseInfo": "2026",
-      "background": "https://image.tmdb.org/t/p/w1280/AoChhCuuagzHaM9e3LtlZjiBqog.jpg"
-    },
-    {
       "id": "tmdb:289517",
       "type": "series",
       "name": "Dead-End Job",
@@ -305,24 +269,6 @@
       "description": "Drowning in debt, a young man takes lucrative part-time jobs from a mysterious agency — only to find his hustle for more money turning nightmarish.",
       "releaseInfo": "2026",
       "background": "https://image.tmdb.org/t/p/w1280/gWedDgBsZkuOho2qe3q2sTQmbpO.jpg"
-    },
-    {
-      "id": "tmdb:332528",
-      "type": "series",
-      "name": "Rule 101",
-      "poster": "https://image.tmdb.org/t/p/w500/ctSpxn1NrLqY0AssmC2H50gJQS2.jpg",
-      "description": "A wealthy professor consumed by sex addiction. A group of students drawn into a forbidden ethical abyss. When a dangerous game of temptation and taboo takes an unexpected turn — a student mysteriously disappears, and everyone believes their secrets will be buried forever. But the arrival of a new face becomes the first domino to fall. The carefully constructed lies, hidden desires, and painful truths of the past begin to unravel, exposing a world of deception and obsession one layer at a time.",
-      "releaseInfo": "2026",
-      "background": "https://image.tmdb.org/t/p/w1280/qOAOx0PHv9X6drsa2b0YG7BWGol.jpg"
-    },
-    {
-      "id": "tmdb:322723",
-      "type": "series",
-      "name": "Boy, with Caution",
-      "poster": "https://image.tmdb.org/t/p/w500/AonnClm8SEfKt1S5MNYrqGnKpD.jpg",
-      "description": "A disgraced teacher finds comfort in an anonymous chat partner, unaware the troubled student behind the messages is growing closer to him.",
-      "releaseInfo": "2026",
-      "background": "https://image.tmdb.org/t/p/w1280/AnaPwTBGbjHcqlQXB7G29GRbiL8.jpg"
     }
   ]
 }
