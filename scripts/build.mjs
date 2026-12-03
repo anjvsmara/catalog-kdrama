@@ -27,11 +27,16 @@ const included=new Set(manual.includeIds.map(Number));
 const reference=new Set(manual.referenceIds.map(Number));
 const norm=s=>String(s||'').toLowerCase().replace(/[^a-z0-9]/g,'');
 const approvedNames=new Set(manual.networkNames.map(norm));
+const blKeywords=new Set(['boys love','boy love','boys love bl','boy love bl','bl','yaoi','male male romance','gay romance','male male love'].map(norm));
+function isBL(d){
+ const tags=d.keywords?.results??d.keywords?.keywords??[];
+ return tags.some(k=>blKeywords.has(norm(k.name)));
+}
 const korean=x=>x.origin_country?.includes('KR')||x.original_language==='ko';
 const details=new Map(), networks=new Map(), candidates=new Map(), trend=new Map();
 const reasons=new Map(), selected=[];
 async function detail(id){
- if(!details.has(id))details.set(id,await api('/tv/'+id,{language:'en-US'}));
+ if(!details.has(id))details.set(id,await api('/tv/'+id,{language:'en-US',append_to_response:'keywords'}));
  return details.get(id);
 }
 function learn(d){for(const n of d.networks||[])if(approvedNames.has(norm(n.name)))networks.set(n.id,n.name);}
@@ -74,6 +79,7 @@ function reject(x,reason){reasons.set(x.id,{id:x.id,name:x.name,reason});}
 for(let i=0;i<pool.length;i+=5){
  await Promise.all(pool.slice(i,i+5).map(async x=>{
   const d=await detail(x.id);x.name=d.name;
+  if(isBL(d))return reject(x,'Boys Love keyword');
   const override=included.has(d.id);
   const networkMatch=d.networks?.some(n=>approvedNames.has(norm(n.name)));
   if((!korean(d)&&!override)||d.genres?.some(g=>excluded.has(g.id))||['Reality','Talk Show','Documentary','News','Video'].includes(d.type))return reject(x,'not Korean scripted drama');
