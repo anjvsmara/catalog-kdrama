@@ -28,13 +28,13 @@
       "background": "https://image.tmdb.org/t/p/w1280/ob7m6JqZ7jSOocR3VL73VxRC6Is.jpg"
     },
     {
-      "id": "tmdb:276161",
+      "id": "tmdb:310209",
       "type": "series",
-      "name": "Teach You a Lesson",
-      "poster": "https://image.tmdb.org/t/p/w500/fMECSPrTmRClSViMsXFYmiYIcWP.jpg",
-      "description": "An inspector from the Educational Rights Protection Bureau (ERPB) who is authorized by the government to use physical intervention and unconventional methods to discipline delinquent students and reform the educational system.",
+      "name": "Nine to Six",
+      "poster": "https://image.tmdb.org/t/p/w500/1iVlL2Prt9Q5BWMfeZQ6d1ZAZBy.jpg",
+      "description": "Falsely blamed for a car fire, Chronic Motors Senior Manager Kang Yi-ji faces demotion. Can she find love and happiness amid office politics?",
       "releaseInfo": "2026",
-      "background": "https://image.tmdb.org/t/p/w1280/sGitHICLzIQQBiwE67lZLy6W67u.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg"
     },
     {
       "id": "tmdb:293610",
@@ -44,6 +44,33 @@
       "description": "In a hospital dominated by ego and corruption, an enigmatic but brilliant surgeon arrives — taking on seemingly impossible cases amid fierce opposition.",
       "releaseInfo": "2026",
       "background": "https://image.tmdb.org/t/p/w1280/mDYIV71RL3mkaW8IfSGNthuVB7l.jpg"
+    },
+    {
+      "id": "tmdb:276161",
+      "type": "series",
+      "name": "Teach You a Lesson",
+      "poster": "https://image.tmdb.org/t/p/w500/fMECSPrTmRClSViMsXFYmiYIcWP.jpg",
+      "description": "An inspector from the Educational Rights Protection Bureau (ERPB) who is authorized by the government to use physical intervention and unconventional methods to discipline delinquent students and reform the educational system.",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/sGitHICLzIQQBiwE67lZLy6W67u.jpg"
+    },
+    {
+      "id": "tmdb:316702",
+      "type": "series",
+      "name": "Final Table",
+      "poster": "https://image.tmdb.org/t/p/w500/uaMjtALuvZC7dGkYllGKKWEWW1J.jpg",
+      "description": "The Table: K-Chef 2026 brings together Korea's top chefs to compete for the title of the country's best chef. Mysterious world-renowned chef Chris K., also known as Kang Han, Song-yi, who is fighting to save her restaurant, perfectionist star chef Woo-jin, and chefs with stories of their own face off in a fierce culinary battle. More than a competition, they find comfort in food and one another.",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/gq3FEuYsUl1r4rQYDCaQvzw1bOd.jpg"
+    },
+    {
+      "id": "tmdb:219246",
+      "type": "series",
+      "name": "When Life Gives You Tangerines",
+      "poster": "https://image.tmdb.org/t/p/w500/1VC3sEFxYXYDqQUCAnvWfUsYg1s.jpg",
+      "description": "In Jeju, a spirited girl and a steadfast boy's island story blossoms into a lifelong tale of setbacks and triumphs — proving love endures across time.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/a9qlroMOHewiDsUR93PYMVfpbF5.jpg"
     },
     {
       "id": "tmdb:300523",
@@ -91,6 +118,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/cnb3SelfQKewpo0bw4HCNRHjwY4.jpg"
     },
     {
+      "id": "tmdb:228689",
+      "type": "series",
+      "name": "Genie, Make a Wish",
+      "poster": "https://image.tmdb.org/t/p/w500/opop2u7Jav6lMNL8fSBTzOeFBDz.jpg",
+      "description": "After a thousand years, a quirky genie returns to grant wishes to a woman born without feelings. Can his magic bring love and wonder to her world?",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/2ds9EWX7cwGfZiRjYqhyw7SbzsW.jpg"
+    },
+    {
       "id": "tmdb:291496",
       "type": "series",
       "name": "Our Sticky Love",
@@ -109,6 +145,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/y2u7d8evmnTivi3LaVql01Sfea4.jpg"
     },
     {
+      "id": "tmdb:217553",
+      "type": "series",
+      "name": "The Trauma Code: Heroes on Call",
+      "poster": "https://image.tmdb.org/t/p/w500/y8h2RwUZM5chv9tuaKVwSPoo3KE.jpg",
+      "description": "To create a top-tier trauma center, a war-seasoned doctor arrives — bringing his blunt but skilled ways to transform his team into life-saving mavericks.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/58XBnfKhP569SuZuXks3fNYpLBm.jpg"
+    },
+    {
       "id": "tmdb:229891",
       "type": "series",
       "name": "Can This Love Be Translated?",
@@ -116,6 +161,60 @@
       "description": "The emotions of a celebrity and her interpreter get lost in translation as they travel the world filming a TV show. Will love find its own language?",
       "releaseInfo": "2026",
       "background": "https://image.tmdb.org/t/p/w1280/svnZYhAboLrwHEtkKRm2mIdjocB.jpg"
+    },
+    {
+      "id": "tmdb:231280",
+      "type": "series",
+      "name": "Good Boy",
+      "poster": "https://image.tmdb.org/t/p/w500/59MAdHaHepsz3uDCU1LyoNQcLlT.jpg",
+      "description": "Olympic medalists join the police force through a special recruitment program, trading medals for badges as they tackle violent crimes and injustices with their athletic skills.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/8l1BN0IIjHmRyW0oDfUfs3F6F4N.jpg"
+    },
+    {
+      "id": "tmdb:280945",
+      "type": "series",
+      "name": "Bon Appétit, Your Majesty",
+      "poster": "https://image.tmdb.org/t/p/w500/exUXEOierAwZ597010TLQka9TFy.jpg",
+      "description": "After time traveling to the Joseon era, a talented chef meets a tyrant king. Her modern dishes captivate his palate, but royal challenges await her.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/ttbmzTZHTzqDK4JniKonMrsQath.jpg"
+    },
+    {
+      "id": "tmdb:314939",
+      "type": "series",
+      "name": "A Love Other Than Yours",
+      "poster": "https://image.tmdb.org/t/p/w500/iKgdhgBPi1cCRRqsUgaxUDRuFP6.jpg",
+      "description": "A realistic, emotionally resonant romance about a couple in their tenth year together whose comfortable relationship is tested by unexpected feelings.",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/moUjiEzpJVNZc7hyNRBbLPt0CPX.jpg"
+    },
+    {
+      "id": "tmdb:239006",
+      "type": "series",
+      "name": "Unmasked",
+      "poster": "https://image.tmdb.org/t/p/w500/piSUZXvzOw7GxwrtRuTmimW8YJE.jpg",
+      "description": "In modern-day Seoul, a crack team of investigative journalists fight for their careers after broadcasting a controversial story. With time running out, the team are given an impossible task if they want to save their jobs – solve a twenty-year-old cold case involving a famous actor who disappeared without a trace.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/xI4sbzJPNorYgTkfYs4ycMombVc.jpg"
+    },
+    {
+      "id": "tmdb:281004",
+      "type": "series",
+      "name": "Beyond the Bar",
+      "poster": "https://image.tmdb.org/t/p/w500/9ZR2antTSNi7eeIeM0E0Ual6pFH.jpg",
+      "description": "A young, rookie lawyer with a strong sense of justice joins a top law firm — navigating the complex legal world under a cold, demanding mentor.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/9MEzfTNfnTvCLHXfRu7a5TSJCsx.jpg"
+    },
+    {
+      "id": "tmdb:233347",
+      "type": "series",
+      "name": "Study Group",
+      "poster": "https://image.tmdb.org/t/p/w500/nZDeIfKCzp0qhu4N3HxrcKWN59J.jpg",
+      "description": "A struggling student at Korea's worst high school forms a study group while protecting his classmates with his fighting skills, hoping to overcome academic challenges and secure a spot in college.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/A32KgHacV0pCJNYIH4JrQb5djGu.jpg"
     },
     {
       "id": "tmdb:246473",
@@ -127,6 +226,69 @@
       "background": "https://image.tmdb.org/t/p/w1280/fRR6jHutlHuYxMeZp4cZfjgafzd.jpg"
     },
     {
+      "id": "tmdb:310326",
+      "type": "series",
+      "name": "Love on the Menu",
+      "poster": "https://image.tmdb.org/t/p/w500/6M34aDRWttbjApzgWqYr43xpJzA.jpg",
+      "description": "A cheerful side dish shop owner and a chef hiding a secret cross paths at a local market, but their path to romance won't be easy.",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/1tuHcp4IAwBZWK82UtmsdQk98Uw.jpg"
+    },
+    {
+      "id": "tmdb:239385",
+      "type": "series",
+      "name": "The Manipulated",
+      "poster": "https://image.tmdb.org/t/p/w500/nOj4nsomFyAVJgpp68L0xq3cREc.jpg",
+      "description": "Taejoong's life is torn apart when he's framed for a heinous crime and imprisoned. Discovering it was all orchestrated by someone on the outside, he embarks on a rage-fueled quest for revenge.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/ngP3rIU1KY7ek0r6hSJFnVsrh9g.jpg"
+    },
+    {
+      "id": "tmdb:259710",
+      "type": "series",
+      "name": "Confidence Queen",
+      "poster": "https://image.tmdb.org/t/p/w500/wUCmw1B6MBRiN6TUSbssKHuJnV0.jpg",
+      "description": "Three con artists with different backgrounds, team up for a daring and adventurous scheme of revenge against the villains of this era.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/brugu6L6cGP7I0G1EH7id46brj2.jpg"
+    },
+    {
+      "id": "tmdb:235355",
+      "type": "series",
+      "name": "Resident Playbook",
+      "poster": "https://image.tmdb.org/t/p/w500/bB5Tu1Rzq6guKsMhV59aszN9c0a.jpg",
+      "description": "First-year OBGYN residents at Yulje Medical Center navigate the chaos of their work and personal lives, all in their quest to become exceptional doctors.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/A4X2JVnABZeZpMAWcI0eBHvLYAl.jpg"
+    },
+    {
+      "id": "tmdb:287010",
+      "type": "series",
+      "name": "Our Golden Days",
+      "poster": "https://image.tmdb.org/t/p/w500/lduvaoMMGS71aLNrz9VMo5yXyMI.jpg",
+      "description": "An interior designer has a one-sided crush on her former college senior – but his best friend is secretly in love with her.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/wM3uUP2XuOTfQU8rjWEK3QlSufG.jpg"
+    },
+    {
+      "id": "tmdb:261980",
+      "type": "series",
+      "name": "Our Unwritten Seoul",
+      "poster": "https://image.tmdb.org/t/p/w500/4wnCkk4HmIzBuyyFGpcGxPKsyjI.jpg",
+      "description": "Twin sisters, whose similarities end with their looks, swap identities amid personal struggles — embarking on a journey to rediscover love and life.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/m0VuPoWQhbgMjVIwAdZmmHgHQrl.jpg"
+    },
+    {
+      "id": "tmdb:297659",
+      "type": "series",
+      "name": "A Graceful Liar",
+      "poster": "https://image.tmdb.org/t/p/w500/93xIl29pE4mBj1FQcm7urCN3Sv0.jpg",
+      "description": "Depicts the story of two lustful women, a mother and daughter who were bound by blood and now meet as mother-in-law and fight a war of lies to take over the golden palace.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/25EsUokBxUoMLIUfwyzsSb3t6FY.jpg"
+    },
+    {
       "id": "tmdb:303143",
       "type": "series",
       "name": "My Royal Nemesis",
@@ -134,6 +296,24 @@
       "description": "A Joseon-era villain doomed to die opens her eyes in modern-day Seoul — where a ruthless chaebol heir may be her last chance to rewrite her fate.",
       "releaseInfo": "2026",
       "background": "https://image.tmdb.org/t/p/w1280/p1ntnKJwn1URGv1xpU6NN33Y11O.jpg"
+    },
+    {
+      "id": "tmdb:307478",
+      "type": "series",
+      "name": "The Perfect Lie",
+      "poster": "https://image.tmdb.org/t/p/w500/frvRrn3QclVP76RkBBKEmwcXEaV.jpg",
+      "description": "After a heart-fluttering date, Joonho, a heart surgeon with a perfect smile, and Jisun, a free-spirited teacher-librarian, share a special night. The next day, they meet at a police station with completely different memories. A shocking polygraph result turns their lives upside down.",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/5V7scQ0nVkNcz8dcHRfZIiHECcc.jpg"
+    },
+    {
+      "id": "tmdb:233219",
+      "type": "series",
+      "name": "ONE: High School Heroes",
+      "poster": "https://image.tmdb.org/t/p/w500/uWK4QcYrLGITRNDvhLelm66j4Er.jpg",
+      "description": "A former model student, pushed by domestic abuse and bullying, joins a group that stands up to school violence and defends its victims.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/6Ohfk6UG6BstEQbwqJ0JHSjHl3O.jpg"
     },
     {
       "id": "tmdb:282810",
@@ -145,6 +325,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/l3qDk8o59jgLfO5HBAJKpCwMAld.jpg"
     },
     {
+      "id": "tmdb:335951",
+      "type": "series",
+      "name": "Summer Vacation",
+      "poster": "https://image.tmdb.org/t/p/w500/ru4oyTVoPVQZPUE5rI3YPMgLHBY.jpg",
+      "description": "An ordinary teen girl longs for something new – will meeting a handsome boy in a countryside village change her life?",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/tXSbEP4vGLOBpJtFg2Vsmm6aStx.jpg"
+    },
+    {
       "id": "tmdb:281016",
       "type": "series",
       "name": "Boyfriend on Demand",
@@ -154,6 +343,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/sjOTFlGapgXFjwV3LmD9eHZEp3d.jpg"
     },
     {
+      "id": "tmdb:256226",
+      "type": "series",
+      "name": "Dear X",
+      "poster": "https://image.tmdb.org/t/p/w500/j2w2PZ5JHEv0HUXwrhsToYiTP4r.jpg",
+      "description": "Behind a beautiful face hides a cruel nature—Baek Ah-jin, who sees through and manipulates others' hearts. After stepping on the sacrifices of many to reach the top, everything begins to change the moment she arrives there. A woman wearing a mask to escape hell and climb to the highest place. And the story of the Xs being brutally crushed by her.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/iDnZoZvv220H6pigUWt3BlfPdxQ.jpg"
+    },
+    {
       "id": "tmdb:295509",
       "type": "series",
       "name": "The Legend of Kitchen Soldier",
@@ -161,6 +359,15 @@
       "description": "A plastic-spoon man is on his way to becoming a legendary army cook—uncovering dark secrets within the base through his cooking skills.",
       "releaseInfo": "2026",
       "background": "https://image.tmdb.org/t/p/w1280/9lQZ18CYk5n3YNbOfmSjkiBrfrk.jpg"
+    },
+    {
+      "id": "tmdb:258025",
+      "type": "series",
+      "name": "Head Over Heels",
+      "poster": "https://image.tmdb.org/t/p/w500/kL42DhVhqjO3NxlB0oNg2Z4TAWP.jpg",
+      "description": "A teenage shaman determined to change fate sets out to save a mysterious boy destined to die. As danger looms, their fated encounter sparks a powerful first love that defies darkness and reclaims hope.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/jpxN1QHRSG660Ql62EHZvZzeaCA.jpg"
     },
     {
       "id": "tmdb:275102",
@@ -208,6 +415,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/p9tpGftvG18M5y5wsBmPrQpVBsd.jpg"
     },
     {
+      "id": "tmdb:281013",
+      "type": "series",
+      "name": "Dynamite Kiss",
+      "poster": "https://image.tmdb.org/t/p/w500/qY3ltlWUB7u3ENocrMOkbGCGYnt.jpg",
+      "description": "A passionate fling in Jeju ends abruptly — until fate reunites an heir and a young woman when she joins his company, disguised as a married mother.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/cTFQKu8CLftXHUCIBGksfL8uhf3.jpg"
+    },
+    {
       "id": "tmdb:300727",
       "type": "series",
       "name": "The Apartment Job",
@@ -217,6 +433,60 @@
       "background": "https://image.tmdb.org/t/p/w1280/stJcZWrpfT2DjY0K261Q2FpxUkS.jpg"
     },
     {
+      "id": "tmdb:259288",
+      "type": "series",
+      "name": "Friendly Rivalry",
+      "poster": "https://image.tmdb.org/t/p/w500/qBQl7x6qSqeuYdgq7rkctm1L4gW.jpg",
+      "description": "A high-teen mystery thriller about a close relationship between teenage girls in a harsher survival competition than entrance examinations.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/z1MKvQJVVMbt1svoV3zjh6cRUTv.jpg"
+    },
+    {
+      "id": "tmdb:223326",
+      "type": "series",
+      "name": "Tempest",
+      "poster": "https://image.tmdb.org/t/p/w500/cCSOw482P0el3ioDnZEDhggrQoj.jpg",
+      "description": "Seo Munju, a highly accomplished diplomat and former ambassador to the United Nations, and Sanho, an international special agent shrouded in a veil of secrets, race to uncover the truth behind an attack that threatens the future stability of the Korean peninsula.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/wyCQovekJ10HnmqCE3lPNaoGDde.jpg"
+    },
+    {
+      "id": "tmdb:226529",
+      "type": "series",
+      "name": "Light Shop",
+      "poster": "https://image.tmdb.org/t/p/w500/iRgH73xibpeNZ8zzPDkIpxuoKgC.jpg",
+      "description": "In a mysterious shop that sells lamps, the dead may return to the world of the living, while the living may not walk out alive.",
+      "releaseInfo": "2024",
+      "background": "https://image.tmdb.org/t/p/w1280/bGcMuFVzW0LitMJWSzp4EjmzQ0b.jpg"
+    },
+    {
+      "id": "tmdb:232766",
+      "type": "series",
+      "name": "Mercy for None",
+      "poster": "https://image.tmdb.org/t/p/w500/AjL335mFBe7LgCqo3w0RNBSbbZU.jpg",
+      "description": "After severing ties with his gang, a former gangster returns to uncover the truth behind his brother's death — embarking on a relentless path of revenge.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/iiAjIwmpiofA0XPwTgpZRZADX1O.jpg"
+    },
+    {
+      "id": "tmdb:227191",
+      "type": "series",
+      "name": "Nine Puzzles",
+      "poster": "https://image.tmdb.org/t/p/w500/eQWEWCOg5LZLu2AihfMueiHGw1Y.jpg",
+      "description": "Ten years after discovering her murdered uncle, Ena and Detective Hansaem must cooperate to stop a series of similar murders - each linked by strange puzzle pieces.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/6OfitF3ifOJmlglcixB3ixnNydW.jpg"
+    },
+    {
+      "id": "tmdb:212957",
+      "type": "series",
+      "name": "Shark: The Storm",
+      "poster": "https://image.tmdb.org/t/p/w500/iG7BrHe92jVFNAHMsFxsvBA9NL8.jpg",
+      "description": "An action noir about the life of Cha Woo-sol, who was born again after meeting martial arts champion Jeong Do-hyeon in a juvenile prison.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/95WN7H6jyzpvZ6UOojrfocKNMuK.jpg"
+    },
+    {
       "id": "tmdb:273977",
       "type": "series",
       "name": "The Art of Sarah",
@@ -224,6 +494,51 @@
       "description": "A body found in the middle of town. A luxe label on the rise. A detective tests every stitch of a woman's story that keeps changing. What really happened?",
       "releaseInfo": "2026",
       "background": "https://image.tmdb.org/t/p/w1280/uLYp6qxGNzDlDtBOAlDbfcf4QgO.jpg"
+    },
+    {
+      "id": "tmdb:285770",
+      "type": "series",
+      "name": "Nice to Not Meet You",
+      "poster": "https://image.tmdb.org/t/p/w500/h14bGZcVxYQzLoxC8KYqUVWvYfU.jpg",
+      "description": "A hateful romance between a professional detective actor who wants to become a melodrama master and a female reporter who was demoted from a political reporter who won the Reporter of the Year award to the entertainment department.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/xiWu9f9jP2NSmXu2hWzrtafrpQ.jpg"
+    },
+    {
+      "id": "tmdb:233742",
+      "type": "series",
+      "name": "Newtopia",
+      "poster": "https://image.tmdb.org/t/p/w500/cIC36RA59lg9ruYtPc7UA3f72yy.jpg",
+      "description": "Jae-yoon, a late military enlistee, and his girlfriend, Young-joo, break up over the phone over growing misunderstandings. But a zombie outbreak rocks the world. A national emergency is declared, a plane crashes in the city center, and Jae-yoon and his unit get trapped on top of a Seoul skyscraper. Young-joo risks the zombie-filled streets to find him. Can their love survive the apocalypse?",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/olRPEYjyjzoMAODjOMjF2K1VlzO.jpg"
+    },
+    {
+      "id": "tmdb:253960",
+      "type": "series",
+      "name": "Human Vapor",
+      "poster": "https://image.tmdb.org/t/p/w500/gSYPd4icODc7QdRA7BK0VqBxBYp.jpg",
+      "description": "A death on live TV. A culprit who turns to gas. Behind it, a secret project that used and discarded the vulnerable. One detective pursues the dark truth.",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/tDjLCYMaJK27PEZHiAtCYujXdRo.jpg"
+    },
+    {
+      "id": "tmdb:271890",
+      "type": "series",
+      "name": "For Eagle Brothers",
+      "poster": "https://image.tmdb.org/t/p/w500/wz27GuklWQF50rXoS3mU9RRcJeO.jpg",
+      "description": "After her husband's sudden death just ten days into their marriage, the eldest sister-in-law must step up as the head of the family, navigating the complex relationships with her five unique brothers-in-law.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/A96xlIu0YhvGiXcDAi1k56uNjti.jpg"
+    },
+    {
+      "id": "tmdb:307602",
+      "type": "series",
+      "name": "Recipe For Love",
+      "poster": "https://image.tmdb.org/t/p/w500/u9CoYXucqSrIVvucjvQq6WsgWOU.jpg",
+      "description": "Two families entangled in a bad relationship for 30 years, resolving misunderstandings, healing each other's wounds, and ultimately being reborn as one family.",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/l1iP4NG6dhEoqooag7btdO807k1.jpg"
     },
     {
       "id": "tmdb:297640",
@@ -244,6 +559,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/p98XiePTvNrXegxyKc6n46UJD85.jpg"
     },
     {
+      "id": "tmdb:238084",
+      "type": "series",
+      "name": "Trigger",
+      "poster": "https://image.tmdb.org/t/p/w500/9eDF8Z4iFFCmQROiuej54rSK9LT.jpg",
+      "description": "As illegal firearms flood into a gun-free South Korea, a resolute cop and a mysterious partner join forces to stop the chaos from sweeping the nation.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/2jiEkTXR7oiQNDfdday8AM9J5qF.jpg"
+    },
+    {
       "id": "tmdb:301886",
       "type": "series",
       "name": "To My Beloved Thief",
@@ -253,6 +577,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/enTNCPGiu3dhul8XTBZEJCLZWbI.jpg"
     },
     {
+      "id": "tmdb:233686",
+      "type": "series",
+      "name": "Karma",
+      "poster": "https://image.tmdb.org/t/p/w500/nZ7SFBgEhgSCaQFFActjcBQeIV1.jpg",
+      "description": "A fateful accident intertwines six lives in a thrilling tale of karma and crime, where each must face their own dark truths and connections.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/66X23qG4RPk7XPDQCFFHHCage3M.jpg"
+    },
+    {
       "id": "tmdb:299365",
       "type": "series",
       "name": "Reborn Rookie",
@@ -260,6 +593,15 @@
       "description": "After a powerful conglomerate chairman is betrayed by his children and wakes up in the body of a young soccer player, he uses his business genius and athletic physique to seek ultimate revenge against his family.",
       "releaseInfo": "2026",
       "background": "https://image.tmdb.org/t/p/w1280/nxOsQE8UrifZpQ9hcZ7xjMHEbmn.jpg"
+    },
+    {
+      "id": "tmdb:258764",
+      "type": "series",
+      "name": "The Divorce Insurance",
+      "poster": "https://image.tmdb.org/t/p/w500/6HAbRWYkX3bouEeHA4bjsUxznKC.jpg",
+      "description": "No Ki-jun, an employee at an insurance company, decides to develop a divorce insurance policy after personally experiencing three divorces that impacted his life and finances. Despite potential biases, he believes divorce is an unforeseen disaster and establishes a team for divorce insurance.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/kXxiTD8ePVtwqQTtTMdJXqVusmi.jpg"
     },
     {
       "id": "tmdb:279323",
@@ -278,6 +620,15 @@
       "description": "When two young pianists from completely different worlds meet at an elite music high school, the melodies of their lives become intimately intertwined.",
       "releaseInfo": "2026",
       "background": "https://image.tmdb.org/t/p/w1280/fYL4I6cezb06BHhQlrNjNhy7jhf.jpg"
+    },
+    {
+      "id": "tmdb:281011",
+      "type": "series",
+      "name": "Would You Marry Me?",
+      "poster": "https://image.tmdb.org/t/p/w500/pfN6Ln8a6Xw23LQw0vL1YL8Kwqh.jpg",
+      "description": "A couple who pretend to be newlyweds, find themselves developing genuine feelings for each other as they navigate their fake marriage.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/gwbw9uaUyO1mUJMuhhWCttBWdVX.jpg"
     },
     {
       "id": "tmdb:233833",
@@ -325,6 +676,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/kgqzwaOzgkaAj12XLYxgK5wB7XA.jpg"
     },
     {
+      "id": "tmdb:292121",
+      "type": "series",
+      "name": "The Scarecrow",
+      "poster": "https://image.tmdb.org/t/p/w500/4buHiyaXkkzIdFDu66GOhvXEqbK.jpg",
+      "description": "A fiercely competitive police officer and an idealistic prosecutor, former high school classmates, reunite while investigating a nationwide serial murder case, pulling them into both a dangerous pursuit and an unresolved personal past.",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/dfLjomSCGwjDe1fQy1QZBHNqgDS.jpg"
+    },
+    {
       "id": "tmdb:294095",
       "type": "series",
       "name": "A Bona Fide Killer",
@@ -332,6 +692,15 @@
       "description": "A seemingly ordinary working mother secretly lives as a legendary sniper who delivers justice where the law fails. After returning from a three-year hiatus, she must balance protecting her family with eliminating dangerous criminals, all while a determined journalist and a relentless detective close in on her hidden identity.",
       "releaseInfo": "2026",
       "background": "https://image.tmdb.org/t/p/w1280/j9AqsMJxuq7NEYJX4Q1vSfKb5CG.jpg"
+    },
+    {
+      "id": "tmdb:259486",
+      "type": "series",
+      "name": "The Haunted Palace",
+      "poster": "https://image.tmdb.org/t/p/w500/dstp4G3muuXFVr9x3McedmhMkRi.jpg",
+      "description": "In a world of folklore and mysticism, a vengeful spirit and a devoted shaman cross paths, sparking a journey of love and redemption",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/dSNOb8E64mGUJJ51VJXlE0cnEtU.jpg"
     },
     {
       "id": "tmdb:284744",
@@ -352,6 +721,33 @@
       "background": "https://image.tmdb.org/t/p/w1280/duXUA6kzqCa56MNfUqoJQa6c6Gg.jpg"
     },
     {
+      "id": "tmdb:154822",
+      "type": "series",
+      "name": "When the Stars Gossip",
+      "poster": "https://image.tmdb.org/t/p/w500/pdOiUbJ0vEJfh5OGFG8y1e4InQ7.jpg",
+      "description": "From two different worlds and with separate missions, an astronaut and a space tourist entangle in space — only to start falling for each other.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/sP0R5F8fkVM0eHcRFXr012rzNAM.jpg"
+    },
+    {
+      "id": "tmdb:280946",
+      "type": "series",
+      "name": "Typhoon Family",
+      "poster": "https://image.tmdb.org/t/p/w500/wPbW5Ll3xNP1PT99Odh6kawkJSM.jpg",
+      "description": "Depicts the struggles of small and medium-sized businesses and their families who face the 1997 IMF crisis head-on.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/qb9e6TO8UU1DNkiGxHHOiqNA5iF.jpg"
+    },
+    {
+      "id": "tmdb:248244",
+      "type": "series",
+      "name": "Undercover High School",
+      "poster": "https://image.tmdb.org/t/p/w500/vXAWUI1pYrBvZoUarGxWj1mtlXp.jpg",
+      "description": "Ace NIS agent Jung Hae-seong is demoted after a mission failure. He goes undercover at a high school to locate King Gojong's missing gold, meeting his teacher Oh Soo-ah, who sees him as her lost first love, stirring old heartbreak.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/lAOiaHI5OoY1t4L5rcmwaf1HkLs.jpg"
+    },
+    {
       "id": "tmdb:307106",
       "type": "series",
       "name": "Between Steps",
@@ -368,6 +764,24 @@
       "description": "Cha Ji-yoon is a 7th-year corporate worker who's tired of both work and dating. She crosses paths with Kang Si-woo, the cynical boss with a terrifying reputation. Unexpectedly, she regains spark in her life as she gets to know the kindness behind his stern words. Amid repeated commutes, accidents at work, and failed relationships, the two become each other's irreplaceable anchor.",
       "releaseInfo": "2026",
       "background": "https://image.tmdb.org/t/p/w1280/zftF4KDGuhAGIA50bywcCXPjz5f.jpg"
+    },
+    {
+      "id": "tmdb:294636",
+      "type": "series",
+      "name": "The Ordinary Jackpot",
+      "poster": "https://image.tmdb.org/t/p/w500/3jLoiPorNssIfLlEuw8Om7ujca6.jpg",
+      "description": "An ordinary office worker wins the lottery – the amount isn't enough for him to quit his job, but it's enough to give him a new outlook on life.",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/oxJIuxIWiBEcIBRDdu48vTwQcJZ.jpg"
+    },
+    {
+      "id": "tmdb:200794",
+      "type": "series",
+      "name": "The Witch",
+      "poster": "https://image.tmdb.org/t/p/w500/AeBzGdbXlSm0FQyhKyYvfr0ugZl.jpg",
+      "description": "The story of a woman who is kicked out of her village and called a \"witch\" when the men that she likes get hurt or die, and a man who risks his life to try to save her from the law of death.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/eMNbpi34w4PJTR6mWDqVF8aZzxj.jpg"
     },
     {
       "id": "tmdb:314784",
@@ -397,6 +811,42 @@
       "background": "https://image.tmdb.org/t/p/w1280/eBD46F44qKGPZiRLffO4q3JF8Hc.jpg"
     },
     {
+      "id": "tmdb:278331",
+      "type": "series",
+      "name": "The First Night with the Duke",
+      "poster": "https://image.tmdb.org/t/p/w500/dlR9GzrDjioALN9W4RMFfjYyIXF.jpg",
+      "description": "Reincarnated as a minor character in a novel, Cha Seon-taek unexpectedly spends a night with Prince Kyungsung, sparking an intense and unexpected romance.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/xPFmxUuZnmYAlpoO5QI9AdYegxt.jpg"
+    },
+    {
+      "id": "tmdb:273418",
+      "type": "series",
+      "name": "Law and the City",
+      "poster": "https://image.tmdb.org/t/p/w500/cVykmkPdo81mLToE2YLeZOLy7yd.jpg",
+      "description": "Story of a lawyer who is known for his good appearance and straightforward personality and is working with Gyeongmin Law Firm for 9 years.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/nZcF5itd412f50krz3WLWDDcB7o.jpg"
+    },
+    {
+      "id": "tmdb:233100",
+      "type": "series",
+      "name": "Love Scout",
+      "poster": "https://image.tmdb.org/t/p/w500/sp7OIpJl6uLiPqTgsc2wwrO9P8c.jpg",
+      "description": "Yoo Eun-ho, a single dad armed with perfection, becomes the secretary of Kang Ji-yun, the CEO of a popular headhunter company, who doesn't do anything except work.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/lzidnBhiOCJdtKkUBD2TOfYLE8d.jpg"
+    },
+    {
+      "id": "tmdb:232402",
+      "type": "series",
+      "name": "S Line",
+      "poster": "https://image.tmdb.org/t/p/w500/7TGolwcia6AI6uvInBOoedAi9Il.jpg",
+      "description": "A young woman with the ability to see mysterious red connections between lovers discovers her secret gift is no longer unique when special glasses granting similar powers appear on the black market.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/buA9gM0cEcBmIcQX79o6QpTYUPT.jpg"
+    },
+    {
       "id": "tmdb:310800",
       "type": "series",
       "name": "Siren's Kiss",
@@ -406,49 +856,49 @@
       "background": "https://image.tmdb.org/t/p/w1280/dWSR0GpWsgnLZCEe6bGZZIzw8YP.jpg"
     },
     {
-      "id": "tmdb:286360",
+      "id": "tmdb:249054",
       "type": "series",
-      "name": "Notes from the Last Row",
-      "poster": "https://image.tmdb.org/t/p/w500/paRFCxAJRZOypfgnzYLo6KH5jjO.jpg",
-      "description": "A literature professor discovers a student's talent and offers him writing lessons — but as he sinks into the story, their sessions spiral into chaos.",
-      "releaseInfo": "2026",
-      "background": "https://image.tmdb.org/t/p/w1280/oBJ6dZ6A1tY1O94RmWnJkkQVbLz.jpg"
+      "name": "Romantics Anonymous",
+      "poster": "https://image.tmdb.org/t/p/w500/tl95sLfjzDwXJs8zZuq6Wnb1WC0.jpg",
+      "description": "A brilliant chocolatier who's afraid of making eye contact meets an heir who can't touch others — but somehow, they're immune to each other.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/2h4rN6HWyvZLyGsfNNzJyQFsfG5.jpg"
     },
     {
-      "id": "tmdb:290193",
+      "id": "tmdb:245079",
       "type": "series",
-      "name": "Mousetrap",
-      "poster": "https://image.tmdb.org/t/p/w500/2mwgHfOyrFrmvozjFoEXHRdfGhv.jpg",
-      "description": "A reclusive writer wakes to find his identity stolen — and must ally with a ruthless loan shark to reclaim his life from a man known as \"The Rat.\"",
-      "releaseInfo": "2026",
-      "background": "https://image.tmdb.org/t/p/w1280/3bHz9dYSZ5XDxY0zDaBpYgUOhE2.jpg"
+      "name": "Hyper Knife",
+      "poster": "https://image.tmdb.org/t/p/w500/hHkiSxa7O8kPjyyTJ9ue2mqYJVx.jpg",
+      "description": "Seok, an eager yet genius neurosurgeon is reunited with Deokhee, the professor who ruined her life long ago. Once, the two surgeons cared for each other more than anyone else. But now with nothing but hatred toward each other, Seok is furious that he is back in her life and vows to take revenge.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/gd6er39HiIfVQIDKhZdMz7FVIw.jpg"
     },
     {
-      "id": "tmdb:270420",
+      "id": "tmdb:224819",
       "type": "series",
-      "name": "No Tail to Tell",
-      "poster": "https://image.tmdb.org/t/p/w500/bSX49M4tjDsnC8dOVQxt1sLgH6z.jpg",
-      "description": "Imbued with the power to grant wishes, a cynical nine-tailed fox's life takes a turn when she encounters a soccer player — altering both of their fates.",
-      "releaseInfo": "2026",
-      "background": "https://image.tmdb.org/t/p/w1280/sa9igU1XIER6bMgtZ2Ejfo1KsD8.jpg"
+      "name": "Dear Hongrang",
+      "poster": "https://image.tmdb.org/t/p/w500/mWGil4jL1jaCoZkZuaNThh0aoVC.jpg",
+      "description": "When a long-missing heir returns with lost memories, love and suspicion entwine. Is he truly Hongrang, or a stranger disturbing hearts and family ties?",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/mrofWp3zypeH2Et5YuvwfMFe0ZK.jpg"
     },
     {
-      "id": "tmdb:300954",
+      "id": "tmdb:317277",
       "type": "series",
-      "name": "The Husband",
-      "poster": "https://image.tmdb.org/t/p/w500/z74qJEf1MRsEEIKFgbeyBAHmJXg.jpg",
-      "description": "Taeju and Seyun are on the verge of divorce. But when a drunken comment from Taeju gets Seyun kidnapped, everything changes. Even worse, he's now the prime suspect. Forced to go on the run, Taeju must rescue his wife on his own. To save her, he pushes himself to the absolute limit.",
+      "name": "Seoul Trip",
+      "poster": "https://image.tmdb.org/t/p/w500/aiuNqdvxjyAqhJD3OpY16xgyKFO.jpg",
+      "description": "Mistaking a local for a pickpocket in Seoul, a stranded tourist chases him home and gets welcomed inside as an expected app guest.",
       "releaseInfo": "2026",
-      "background": "https://image.tmdb.org/t/p/w1280/lfTUwBiSyCVcvBPAMzSOYGUgr2c.jpg"
+      "background": "https://image.tmdb.org/t/p/w1280/AvYanSl2uJQNsP1H4be3cv3nNjv.jpg"
     },
     {
-      "id": "tmdb:278113",
+      "id": "tmdb:271309",
       "type": "series",
-      "name": "Gold Land",
-      "poster": "https://image.tmdb.org/t/p/w500/qhbwTTeSnIGctR4CEmHc9RQBwtT.jpg",
-      "description": "A young woman working as an airport security agent accidentally comes into possession of a smuggling ring’s gold bars. Caught in a chaotic whirlwind of greed and betrayal among various parties vying for the gold, she becomes consumed by the desire to claim it all for herself.",
-      "releaseInfo": "2026",
-      "background": "https://image.tmdb.org/t/p/w1280/AoJgqEYpxRWd58gNQKNwYlPUFeZ.jpg"
+      "name": "Buried Hearts",
+      "poster": "https://image.tmdb.org/t/p/w500/vKf5h2xEtmTSp4GcYXPOUWdocQ7.jpg",
+      "description": "Seo Dong-ju, who hacked a political slush fund worth two trillion won, risks it all for revenge.",
+      "releaseInfo": "2025",
+      "background": "https://image.tmdb.org/t/p/w1280/vJMoMgjavkgkaUBDGQVVv4OjTjf.jpg"
     }
   ]
 }
