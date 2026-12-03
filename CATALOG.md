@@ -1,0 +1,3 @@
+# K-Drama catalog preview
+
+TMDB-only runtime, with manual reference titles checked against Korean Drama Calendar, MyDramaDB, Soompi and the 2026 Korean television list. No scraping or Worker. Network IDs are learned from TMDB TV details and matched against configured names. The workflow logs missing reference titles and rejection reasons. Latest: 45 days, 50 titles; Popular: recent episodes within two years, 100 titles. Manual includes bypass origin/network checks but not metadata or air-date checks. Reference IDs prioritize discovery, not automatic acceptance. Update sources and reference IDs periodically. TMDB metadata does not guarantee Nuvio detail resolution. This product uses the TMDB API but is not endorsed or certified by TMDB.
