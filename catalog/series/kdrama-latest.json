@@ -1,0 +1,333 @@
+{
+  "metas": [
+    {
+      "id": "tmdb:83893",
+      "type": "series",
+      "name": "KBS Drama Special",
+      "poster": "https://image.tmdb.org/t/p/w500/vjy0U54NJlQKpAy5mEvVULIenCq.jpg",
+      "description": "Forget the existing one-act dramas! Short but impactive! KBS Drama Special presents high quality single episode dramas. Dramas are the broadcast content with the widest public appeal. KBS Drama Special will produce short dramas of far-reaching impact involving at times a serious social message, unique emotions or perspectives. It will stay abreast of modern viewership.",
+      "releaseInfo": "2010",
+      "background": "https://image.tmdb.org/t/p/w1280/dXUkmmQ0yhAUNClCA7CxS3LO9QJ.jpg"
+    },
+    {
+      "id": "tmdb:310209",
+      "type": "series",
+      "name": "Nine to Six",
+      "poster": "https://image.tmdb.org/t/p/w500/1iVlL2Prt9Q5BWMfeZQ6d1ZAZBy.jpg",
+      "description": "Falsely blamed for a car fire, Chronic Motors Senior Manager Kang Yi-ji faces demotion. Can she find love and happiness amid office politics?",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg"
+    },
+    {
+      "id": "tmdb:326975",
+      "type": "series",
+      "name": "What a Boss Wants",
+      "poster": "https://image.tmdb.org/t/p/w500/1lrHuB1zHomAa4CIbfIrgkmftBA.jpg",
+      "description": "A struggling CEO's only hope to turn his career around lies in an indie singer – but neither of them expected to fall for each other.",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/ypJyuwEqvF60u3H1yprnrYZPtw9.jpg"
+    },
+    {
+      "id": "tmdb:329190",
+      "type": "series",
+      "name": "Mission: Mompossible",
+      "poster": "https://image.tmdb.org/t/p/w500/hEYZKBYnacGDUUtE2Rs0Z5uyQWi.jpg",
+      "description": "Two women from seemingly-opposite backgrounds both navigate the difficulties of mothering adult children.",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/1zjYoBml8sDVydnwc6DInscwa4p.jpg"
+    },
+    {
+      "id": "tmdb:320406",
+      "type": "series",
+      "name": "Family Register",
+      "poster": "https://image.tmdb.org/t/p/w500/1NyZYjWNfFmnXBpkdIg4iKIhHqy.jpg",
+      "description": "Judged as a mistress’s daughter, a young woman fights a stigma she never chose. Meanwhile, another woman’s life stands still after her husband's betrayal. Bound together by the death of the man who tore their lives apart, these two apparent enemies are forced to confront one another under one roof. As families scarred by hatred and heartbreak collide, old wounds resurface. Facing years of prejudice, they set out to reclaim their lives and transform their bitter fate into an unexpected family bond.",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/xBFkSHJAco6XCwYZ3YRZc81pn22.jpg"
+    },
+    {
+      "id": "tmdb:326991",
+      "type": "series",
+      "name": "A Trap Called Desire",
+      "poster": "https://image.tmdb.org/t/p/w500/repjdxPyA19x0ghyJFmECTDwGvj.jpg",
+      "description": "Falsely accused of murder, a woman loses everything overnight. Determined to reclaim her stolen life, she uncovers a far-reaching conspiracy as she exposes hidden truths and confronts the powerful figures who sacrificed innocent lives to protect their own ambitions.",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/qJeyb3SHzH9B8K6ozayzE6VbmA3.jpg"
+    },
+    {
+      "id": "tmdb:299764",
+      "type": "series",
+      "name": "Happy Anding",
+      "poster": "https://image.tmdb.org/t/p/w500/4fjhWeTNyTz0ElvDpjOthABNp3g.jpg",
+      "description": "The story of three unknown comedians who are running towards their dreams and a woman whose life has collapsed, getting back up and finding her dream.",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/uh1RVXu8o2nQ1WP5Gnl5pO8p6nF.jpg"
+    },
+    {
+      "id": "tmdb:342666",
+      "type": "series",
+      "name": "Sound:Track",
+      "poster": "https://image.tmdb.org/t/p/w500/lvW28DJj6CnI74AXx1Vcx4t3kbr.jpg",
+      "description": "It is an anthology consisting of eight independent stories that explore moments of love, separation, and personal growth through “that song”—a song that everyone has encountered at least once in their life.",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/1yqowq5ppTE7mEv1pd3txEG6rcF.jpg"
+    },
+    {
+      "id": "tmdb:226102",
+      "type": "series",
+      "name": "Crash",
+      "poster": "https://image.tmdb.org/t/p/w500/7PbecqJmo620ngl4X3hW0Ht6WVI.jpg",
+      "description": "A drama about Cha Yeon-ho, a reasonable individualist from KAIST, and Min So-hee, a traffic investigation ace with cool judgment and warm sensitivity at the Traffic Crime Investigation (TCI).",
+      "releaseInfo": "2024",
+      "background": "https://image.tmdb.org/t/p/w1280/4wZZ8CGEsjXaKt5TosiFqbaPymD.jpg"
+    },
+    {
+      "id": "tmdb:303552",
+      "type": "series",
+      "name": "The Substitute",
+      "poster": "https://image.tmdb.org/t/p/w500/syKpHtIH8xPrcpNwXOgL3dhJ4Rk.jpg",
+      "description": "A brilliant but low-income student uses his smarts for his own gain, but his wealthy rival might ruin both of their lives",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/uM1UWqjY4bGtiSRqYTVtAraRPnh.jpg"
+    },
+    {
+      "id": "tmdb:313738",
+      "type": "series",
+      "name": "One of a Kind Romance",
+      "poster": "https://image.tmdb.org/t/p/w500/zBTSQ6FA4b3j5kzpHB0gO1y8pf6.jpg",
+      "description": "A part-time job worker and an actor share a secret past connection – but when their paths cross again, they face a furious stalker.",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/4LG8B2AkdFNidV8EQn6J3GH68lF.jpg"
+    },
+    {
+      "id": "tmdb:340751",
+      "type": "series",
+      "name": "In Your Corner",
+      "poster": "https://image.tmdb.org/t/p/w500/hRNAAx4i3PRFLl5LNYDKh9xQNIZ.jpg",
+      "description": "Moon Do-hyeok and Yoon Si-woo are childhood neighborhood friends who have known each other since they were young. Living their separate daily lives as a boxing gym trainer and a content marketer, the two are close enough to come and go from each other's homes and share even the smallest details of their lives. As they navigate unexpected incidents and crises big and small while working toward their own goals, they gradually begin to see each other—whom they had always taken for granted—in a special new light. A subtle shift begins within their familiar friendship. Will the two of them be able to cross the line from friends to lovers and start a new romance?",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/wiUeCkvkCSRSaGvwiD0JtLP171d.jpg"
+    },
+    {
+      "id": "tmdb:293607",
+      "type": "series",
+      "name": "100 Days of Deception",
+      "poster": "https://image.tmdb.org/t/p/w500/b1g5Swp1QsRwrx0AoHUkZvdam1m.jpg",
+      "description": "Hoping for freedom, Gyeongseong's top pickpocket infiltrates the Japanese colonial government to steal secrets — only to fall for her target's son.",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/3SvKCITqMtjgPIhFBjRc4yTAc4H.jpg"
+    },
+    {
+      "id": "tmdb:316702",
+      "type": "series",
+      "name": "Final Table",
+      "poster": "https://image.tmdb.org/t/p/w500/uaMjtALuvZC7dGkYllGKKWEWW1J.jpg",
+      "description": "The Table: K-Chef 2026 brings together Korea's top chefs to compete for the title of the country's best chef. Mysterious world-renowned chef Chris K., also known as Kang Han, Song-yi, who is fighting to save her restaurant, perfectionist star chef Woo-jin, and chefs with stories of their own face off in a fierce culinary battle. More than a competition, they find comfort in food and one another.",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/gq3FEuYsUl1r4rQYDCaQvzw1bOd.jpg"
+    },
+    {
+      "id": "tmdb:301354",
+      "type": "series",
+      "name": "Sword & Silence",
+      "poster": "https://image.tmdb.org/t/p/w500/jlHH1OGMrupWfVSeiGkxPabmSYN.jpg",
+      "description": "Six centuries of war have left the Three Kingdoms in turmoil. Facing powerful rivals, a small nation fights to unite a divided land.",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/ohxUMg44IaMTtdaSmPn1M1QW3Js.jpg"
+    },
+    {
+      "id": "tmdb:334517",
+      "type": "series",
+      "name": "Oh! My Guard",
+      "poster": "https://image.tmdb.org/t/p/w500/dg4IIruyBEtSgjW5fdXi46xrSzC.jpg",
+      "description": "A wildly unpredictable romance begins when a flawed “master of melodrama” actor encounters a mysterious woman who believes she is the female lead of a TV drama.",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/jFpUscK4vAj2F6pZH1ZT20cO6sw.jpg"
+    },
+    {
+      "id": "tmdb:310326",
+      "type": "series",
+      "name": "Love on the Menu",
+      "poster": "https://image.tmdb.org/t/p/w500/6M34aDRWttbjApzgWqYr43xpJzA.jpg",
+      "description": "A cheerful side dish shop owner and a chef hiding a secret cross paths at a local market, but their path to romance won't be easy.",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/1tuHcp4IAwBZWK82UtmsdQk98Uw.jpg"
+    },
+    {
+      "id": "tmdb:243761",
+      "type": "series",
+      "name": "Good Partner",
+      "poster": "https://image.tmdb.org/t/p/w500/5I9RHQXYhEF0bLP5Waal6iQfnWq.jpg",
+      "description": "Cha Eun-kyung, a 17-year veteran divorce lawyer, faces a personal crisis when her own marriage is threatened while working alongside rookie lawyer Han Yu-ri, whose differing values lead to tension as they navigate their complex cases at Law Firm Daejung.",
+      "releaseInfo": "2024",
+      "background": "https://image.tmdb.org/t/p/w1280/tNHTruWAXAEaoqgCnD3Jv5xUmzx.jpg"
+    },
+    {
+      "id": "tmdb:307478",
+      "type": "series",
+      "name": "The Perfect Lie",
+      "poster": "https://image.tmdb.org/t/p/w500/frvRrn3QclVP76RkBBKEmwcXEaV.jpg",
+      "description": "After a heart-fluttering date, Joonho, a heart surgeon with a perfect smile, and Jisun, a free-spirited teacher-librarian, share a special night. The next day, they meet at a police station with completely different memories. A shocking polygraph result turns their lives upside down.",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/5V7scQ0nVkNcz8dcHRfZIiHECcc.jpg"
+    },
+    {
+      "id": "tmdb:322052",
+      "type": "series",
+      "name": "Wintertime",
+      "poster": "https://image.tmdb.org/t/p/w500/6NLUre9zwm43d659sYCZs4AC0DV.jpg",
+      "description": "Seunghyeok and Ihyeon were once inseparable friends in high school who were clearly in love, yet neither could bring themselves to say the words outright. Then an irreversible choice led to a misunderstanding, and now, years later, they meet again. Driven purely by necessity, the two join as if entering a contract, yet their feelings have never changed. Can the two former friends put the past behind and move towards a new season in their relationship?",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/5gB4CYt9LDJNiifDGVZs6Za5bLd.jpg"
+    },
+    {
+      "id": "tmdb:342594",
+      "type": "series",
+      "name": "The Bride Who Took My Heart and Curse",
+      "poster": "https://image.tmdb.org/t/p/w500/bc4FeODzH4qqjFM6tKmpBYdxyXq.jpg",
+      "description": "Seo Hae-in becomes a “curse bride,” taking on every misfortune of a chaebol family for the sake of Cha Hyeok-jun, the boy who once promised to protect her. But amid Hyeok-jun's misunderstanding and coldness and the family's endless schemes, she is betrayed by the man she loves and stands to lose everything. When Hyeok-jun finally learns the truth, he tries to win her back, but Hae-in is already set on choosing a new life. In a fate tangled with love and betrayal, obsession and sacrifice, can Hae-in find a happiness of her own?",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/eHojELZlDswXZWLwjdLWAZdfGaU.jpg"
+    },
+    {
+      "id": "tmdb:338554",
+      "type": "series",
+      "name": "ENHYPEN WORLD: STORY FILM",
+      "poster": "https://image.tmdb.org/t/p/w500/x9ZSUvrXNl9NuTvxpPXn6vZBl6x.jpg",
+      "description": "Trapped in a day from memories that repeats endlessly, ENHYPEN are slowly forgetting even each other’s names. I am the only one who remembers them. A journey begins to piece together the torn fragments of the past and reclaim the memories they’ve lost.",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/3igBltVlZhGcXfZHKqzkYPMNEIb.jpg"
+    },
+    {
+      "id": "tmdb:342495",
+      "type": "series",
+      "name": "Nice to Meet You",
+      "poster": "https://image.tmdb.org/t/p/w500/i0zZtPjt0XyQBqqksBXtvrAu7si.jpg",
+      "description": "Han Seo-yoon starts a new job hoping for a fresh beginning, only to discover that her new boss is Kang Do-hee, her unforgettable first love. Their unexpected reunion rekindles old feelings and tests their professionalism as they try to keep up appearances at the office.",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:279246",
+      "type": "series",
+      "name": "The Remarried Empress",
+      "poster": "https://image.tmdb.org/t/p/w500/3x6c9ybt0762idyzIifUZeTD5MZ.jpg",
+      "description": "Beloved Empress Navier rules the Eastern Empire alongside Emperor Sovieshu. But when Sovieshu falls for a runaway slave and demands a divorce, Navier will agree on one condition: that she's given approval to remarry rival Prince Heinrey of the Western Kingdom.",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/fNcpHmuZLKoyhNMBEzdqzX8iIvg.jpg"
+    },
+    {
+      "id": "tmdb:303745",
+      "type": "series",
+      "name": "Love in Disguise",
+      "poster": "https://image.tmdb.org/t/p/w500/c9DEtqCDZBPL9i06WmbDrcndrBy.jpg",
+      "description": "Taekang Group's successor, Yoon Yi-jun, is the prime suspect of a shocking murder. To uncover the truth, Kang Jae-hee goes undercover as a male secretary to keep an eye on Yi-jun. The closer they get to what really happened, the closer Yi-jun and Jae-hee become. Will Jae-hee, who is hiding her identity, and Yi-jun, who is hiding a secret, be able to let their true feelings be known to one another?",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/ob7m6JqZ7jSOocR3VL73VxRC6Is.jpg"
+    },
+    {
+      "id": "tmdb:335951",
+      "type": "series",
+      "name": "Summer Vacation",
+      "poster": "https://image.tmdb.org/t/p/w500/ru4oyTVoPVQZPUE5rI3YPMgLHBY.jpg",
+      "description": "An ordinary teen girl longs for something new – will meeting a handsome boy in a countryside village change her life?",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/tXSbEP4vGLOBpJtFg2Vsmm6aStx.jpg"
+    },
+    {
+      "id": "tmdb:300523",
+      "type": "series",
+      "name": "The Blue Road",
+      "poster": "https://image.tmdb.org/t/p/w500/cVbilrgtgKi7gN74KK4voyV7iDR.jpg",
+      "description": "Two detectives join forces when brutal murders and cryptic messages surface across borders — but the deadly truth lurks dangerously close.",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/7ojpD6ARKYhRxnsjzMIrorOfj4T.jpg"
+    },
+    {
+      "id": "tmdb:322051",
+      "type": "series",
+      "name": "The Sound of Sugar Cubes",
+      "poster": "https://image.tmdb.org/t/p/w500/g93FD4IwGc5ZokStoc8cYC8fu55.jpg",
+      "description": "A high school boy who can hear the emotions and memories of others through sound tries to hide his unusual ability from the world. His encounter with a seemingly perfect idol trainee forces him to confront feelings he has long suppressed. As love, obsession, and emotional wounds intertwine, their relationship reveals the fragile boundary between salvation and destruction.",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/bGveCIHFN2FZrn4OcXsHZiQrrgr.jpg"
+    },
+    {
+      "id": "tmdb:339422",
+      "type": "series",
+      "name": "I Became the Killer's Prey",
+      "poster": "https://image.tmdb.org/t/p/w500/vML0xSJ7nqnseUubKtiGlJcko89.jpg",
+      "description": "On an otherwise ordinary afternoon, 'Jun-hwi' encounters a killer who has broken into an empty house. Having lost a friend and now finding himself the killer's next target, he chooses not to flee-but instead prepares a dangerous counterattack...!",
+      "releaseInfo": "2026"
+    },
+    {
+      "id": "tmdb:293610",
+      "type": "series",
+      "name": "Doctor X: Mafia in White",
+      "poster": "https://image.tmdb.org/t/p/w500/nDDVzQfv95PGwj9nV2fJvUrkcvU.jpg",
+      "description": "In a hospital dominated by ego and corruption, an enigmatic but brilliant surgeon arrives — taking on seemingly impossible cases amid fierce opposition.",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/mDYIV71RL3mkaW8IfSGNthuVB7l.jpg"
+    },
+    {
+      "id": "tmdb:332269",
+      "type": "series",
+      "name": "Francesca Next Door",
+      "poster": "https://image.tmdb.org/t/p/w500/xiB4NaaTssLxFEIao3IOb9MOHHB.jpg",
+      "description": "Woo-ju, a dedicated student preparing for medical school, has his life turned upside down when Na-young, a vampire transfer student from Romania, arrives at his school. As he becomes her keeper and helps her navigate school life, their constant clashes lead to unexpected feelings that leave Na-young questioning whether it's love or simply her vampire instincts.",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/oD8zIQxAkIob0XZXXdkVaQYI67S.jpg"
+    },
+    {
+      "id": "tmdb:309709",
+      "type": "series",
+      "name": "SKZ VLOG",
+      "poster": "https://image.tmdb.org/t/p/w500/5iupIBw8WuNx4HjAYMkrnLGxFPE.jpg",
+      "description": "A vlog that shows Stray Kids’ daily life, behind-the-scenes moments, and personal experiences.",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tmdb:328626",
+      "type": "series",
+      "name": "Second Plate",
+      "poster": "https://image.tmdb.org/t/p/w500/2gdkgBlJCw4UpubfH8g4wPzkXa.jpg",
+      "description": "Kang Yu Hyeon once dreamed of becoming a chef and entered culinary school with complete confidence in his abilities. However, after meeting his exceptionally talented junior, O Min Gyeom, he is forced to confront a level of skill he cannot surpass. Unable to come to terms with the gap between them, Yu Hyeon gives up on his dream and drops out of university.\n\nYears later, Yu Hyeon is living an ordinary life as a product developer at a food company. Just when he thinks the past is behind him, he reunites with Min Gyeom, who has become a renowned chef, when the two are assigned to collaborate on the development of a new product.\n\nAs old wounds resurface and lingering feelings refuse to fade, the reunion challenges both men to face the past they never truly left behind.",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/dghCzVY5bKKeDhPmoM5nLUkYOTO.jpg"
+    },
+    {
+      "id": "tmdb:307106",
+      "type": "series",
+      "name": "Between Steps",
+      "poster": "https://image.tmdb.org/t/p/w500/guKx4FP8QYBsyGZchJp1BaXPCJl.jpg",
+      "description": "Minjae, a former swimmer, lost a leg to illness. Now a PhD student, he's built a quiet, controlled life, until Yujin, a master's student starting over after losing her way, throws it off balance. In a robotics lab, their romance turns fiery, bittersweet, and tender.",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/wwSoLQrLyiXXUbRnZq1eWBbHaRR.jpg"
+    },
+    {
+      "id": "tmdb:311648",
+      "type": "series",
+      "name": "Make Me Tingle",
+      "poster": "https://image.tmdb.org/t/p/w500/iczJTrV4NPEDQR3WooTasFagsy7.jpg",
+      "description": "A marketer with traditional views on love and marriage tries to navigate a connection with an adult toy company CEO with different values.",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/4vqJTCRzckYrsqqaXCiN1ObJBNL.jpg"
+    },
+    {
+      "id": "tmdb:318634",
+      "type": "series",
+      "name": "Twisted Tie",
+      "poster": "https://image.tmdb.org/t/p/w500/3Xl69rVjSgY9oDFkGnZhXUpdDgp.jpg",
+      "description": "A rookie falls for his intimidating boss after a stormy night together, but a rival's arrival turns their secret office romance into a tangled game.",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/4AK4wvNoBtqkpJ7oC3EZlYn96td.jpg"
+    },
+    {
+      "id": "tmdb:341480",
+      "type": "series",
+      "name": "My Ex-Bias Problem",
+      "poster": "https://image.tmdb.org/t/p/w500/nOEWQsZhH8xK8CqIeX7hRptaWn6.jpg",
+      "description": "Your former idol is now your biggest headache?! He may have lost his fans, but could he win her heart back?",
+      "releaseInfo": "2026"
+    }
+  ]
+}
