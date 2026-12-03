@@ -1,15 +1,6 @@
 {
   "metas": [
     {
-      "id": "tmdb:83893",
-      "type": "series",
-      "name": "KBS Drama Special",
-      "poster": "https://image.tmdb.org/t/p/w500/vjy0U54NJlQKpAy5mEvVULIenCq.jpg",
-      "description": "Forget the existing one-act dramas! Short but impactive! KBS Drama Special presents high quality single episode dramas. Dramas are the broadcast content with the widest public appeal. KBS Drama Special will produce short dramas of far-reaching impact involving at times a serious social message, unique emotions or perspectives. It will stay abreast of modern viewership.",
-      "releaseInfo": "2010",
-      "background": "https://image.tmdb.org/t/p/w1280/dXUkmmQ0yhAUNClCA7CxS3LO9QJ.jpg"
-    },
-    {
       "id": "tmdb:310209",
       "type": "series",
       "name": "Nine to Six",
@@ -17,6 +8,15 @@
       "description": "Falsely blamed for a car fire, Chronic Motors Senior Manager Kang Yi-ji faces demotion. Can she find love and happiness amid office politics?",
       "releaseInfo": "2026",
       "background": "https://image.tmdb.org/t/p/w1280/eQQ5z8oHYBGTAVsvRm9TYibCWVD.jpg"
+    },
+    {
+      "id": "tmdb:305551",
+      "type": "series",
+      "name": "Merry Berry Love",
+      "poster": "https://image.tmdb.org/t/p/w500/aOz2lRcVTkYZpz1dGIGtJsirvsu.jpg",
+      "description": "When star Korean spatial designer Lee Yubin loses everything, he heads off to a Japanese island. There, he meets Karin, a resilient strawberry farmer. Hailing from different worlds, their lives collide in a big misunderstanding. Buckle up for \"Merry Berry Love,\" a sweet and sour Korea-Japan rom-com.",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/vPDVee1j6w0hJ2xMJ2bU5HVBA0Z.jpg"
     },
     {
       "id": "tmdb:326975",
@@ -73,29 +73,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/1yqowq5ppTE7mEv1pd3txEG6rcF.jpg"
     },
     {
-      "id": "tmdb:339694",
-      "type": "series",
-      "name": "Reversed Lovers",
-      "poster": "https://image.tmdb.org/t/p/w500/sp2aWmJEOTyuODmFrgZOIkMOxWy.jpg",
-      "releaseInfo": "2026",
-      "background": "https://image.tmdb.org/t/p/w1280/bCTcaJ6txhx2lIKfZTG9SGfFumL.jpg"
-    },
-    {
-      "id": "tmdb:343691",
-      "type": "series",
-      "name": "책책책! 책을 읽읍시다 리턴즈",
-      "poster": "https://image.tmdb.org/t/p/w500/eJvQqsijtPIVXNwg64agZSRJ4M7.jpg",
-      "releaseInfo": "2026",
-      "background": "https://image.tmdb.org/t/p/w1280/8clI5pFBxIiO0f0JSDjuMUvURA0.jpg"
-    },
-    {
-      "id": "tmdb:344523",
-      "type": "series",
-      "name": "너땜시 산다이",
-      "poster": "https://image.tmdb.org/t/p/w500/d9pDBcQ77TqDBCMMUX6qZp7PGv2.jpg",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:320513",
       "type": "series",
       "name": "kiDnap GAME",
@@ -130,22 +107,6 @@
       "description": "A part-time job worker and an actor share a secret past connection – but when their paths cross again, they face a furious stalker.",
       "releaseInfo": "2026",
       "background": "https://image.tmdb.org/t/p/w1280/4LG8B2AkdFNidV8EQn6J3GH68lF.jpg"
-    },
-    {
-      "id": "tmdb:340751",
-      "type": "series",
-      "name": "In Your Corner",
-      "poster": "https://image.tmdb.org/t/p/w500/hRNAAx4i3PRFLl5LNYDKh9xQNIZ.jpg",
-      "description": "Moon Do-hyeok and Yoon Si-woo are childhood neighborhood friends who have known each other since they were young. Living their separate daily lives as a boxing gym trainer and a content marketer, the two are close enough to come and go from each other's homes and share even the smallest details of their lives. As they navigate unexpected incidents and crises big and small while working toward their own goals, they gradually begin to see each other—whom they had always taken for granted—in a special new light. A subtle shift begins within their familiar friendship. Will the two of them be able to cross the line from friends to lovers and start a new romance?",
-      "releaseInfo": "2026",
-      "background": "https://image.tmdb.org/t/p/w1280/wiUeCkvkCSRSaGvwiD0JtLP171d.jpg"
-    },
-    {
-      "id": "tmdb:343712",
-      "type": "series",
-      "name": "Stealing My Stepmother's Man",
-      "poster": "https://image.tmdb.org/t/p/w500/aPLvFjGojJsfyNg300fsgwPy1HP.jpg",
-      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:293607",
@@ -193,13 +154,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/1tuHcp4IAwBZWK82UtmsdQk98Uw.jpg"
     },
     {
-      "id": "tmdb:344172",
-      "type": "series",
-      "name": "하지 못한 말",
-      "poster": "https://image.tmdb.org/t/p/w500/fEQegzYkCjgkVCPj662JsZHOk4Z.jpg",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:243761",
       "type": "series",
       "name": "Good Partner",
@@ -225,40 +179,6 @@
       "description": "Seunghyeok and Ihyeon were once inseparable friends in high school who were clearly in love, yet neither could bring themselves to say the words outright. Then an irreversible choice led to a misunderstanding, and now, years later, they meet again. Driven purely by necessity, the two join as if entering a contract, yet their feelings have never changed. Can the two former friends put the past behind and move towards a new season in their relationship?",
       "releaseInfo": "2026",
       "background": "https://image.tmdb.org/t/p/w1280/5gB4CYt9LDJNiifDGVZs6Za5bLd.jpg"
-    },
-    {
-      "id": "tmdb:342594",
-      "type": "series",
-      "name": "The Bride Who Took My Heart and Curse",
-      "poster": "https://image.tmdb.org/t/p/w500/bc4FeODzH4qqjFM6tKmpBYdxyXq.jpg",
-      "description": "Seo Hae-in becomes a “curse bride,” taking on every misfortune of a chaebol family for the sake of Cha Hyeok-jun, the boy who once promised to protect her. But amid Hyeok-jun's misunderstanding and coldness and the family's endless schemes, she is betrayed by the man she loves and stands to lose everything. When Hyeok-jun finally learns the truth, he tries to win her back, but Hae-in is already set on choosing a new life. In a fate tangled with love and betrayal, obsession and sacrifice, can Hae-in find a happiness of her own?",
-      "releaseInfo": "2026",
-      "background": "https://image.tmdb.org/t/p/w1280/eHojELZlDswXZWLwjdLWAZdfGaU.jpg"
-    },
-    {
-      "id": "tmdb:326298",
-      "type": "series",
-      "name": "국세청 망나니 : 세금 사냥꾼",
-      "poster": "https://image.tmdb.org/t/p/w500/3JizEy9ovz1JEFUDy5cBGmBs9eQ.jpg",
-      "releaseInfo": "2026",
-      "background": "https://image.tmdb.org/t/p/w1280/2pvRgOjZ5YKnFP2SK1NplQC1Nv6.jpg"
-    },
-    {
-      "id": "tmdb:338554",
-      "type": "series",
-      "name": "ENHYPEN WORLD: STORY FILM",
-      "poster": "https://image.tmdb.org/t/p/w500/x9ZSUvrXNl9NuTvxpPXn6vZBl6x.jpg",
-      "description": "Trapped in a day from memories that repeats endlessly, ENHYPEN are slowly forgetting even each other’s names. I am the only one who remembers them. A journey begins to piece together the torn fragments of the past and reclaim the memories they’ve lost.",
-      "releaseInfo": "2026",
-      "background": "https://image.tmdb.org/t/p/w1280/3igBltVlZhGcXfZHKqzkYPMNEIb.jpg"
-    },
-    {
-      "id": "tmdb:342495",
-      "type": "series",
-      "name": "Nice to Meet You",
-      "poster": "https://image.tmdb.org/t/p/w500/i0zZtPjt0XyQBqqksBXtvrAu7si.jpg",
-      "description": "Han Seo-yoon starts a new job hoping for a fresh beginning, only to discover that her new boss is Kang Do-hee, her unforgettable first love. Their unexpected reunion rekindles old feelings and tests their professionalism as they try to keep up appearances at the office.",
-      "releaseInfo": "2026"
     },
     {
       "id": "tmdb:279246",
@@ -306,29 +226,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/bGveCIHFN2FZrn4OcXsHZiQrrgr.jpg"
     },
     {
-      "id": "tmdb:339422",
-      "type": "series",
-      "name": "I Became the Killer's Prey",
-      "poster": "https://image.tmdb.org/t/p/w500/vML0xSJ7nqnseUubKtiGlJcko89.jpg",
-      "description": "On an otherwise ordinary afternoon, 'Jun-hwi' encounters a killer who has broken into an empty house. Having lost a friend and now finding himself the killer's next target, he chooses not to flee-but instead prepares a dangerous counterattack...!",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:340373",
-      "type": "series",
-      "name": "언더커버 셰프: 멀리서 찾아온 벗",
-      "poster": "https://image.tmdb.org/t/p/w500/dMig74i3wfPDWE9kJNYWRDqtJxc.jpg",
-      "releaseInfo": "2026",
-      "background": "https://image.tmdb.org/t/p/w1280/a20lPObehOh4swZioem1QAaLgh.jpg"
-    },
-    {
-      "id": "tmdb:342469",
-      "type": "series",
-      "name": "미스틱: 내일의 스타를 조각하다",
-      "poster": "https://image.tmdb.org/t/p/w500/xjuRkyjhidvajvWXuCXujLNNucY.jpg",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:293610",
       "type": "series",
       "name": "Doctor X: Mafia in White",
@@ -347,67 +244,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/oD8zIQxAkIob0XZXXdkVaQYI67S.jpg"
     },
     {
-      "id": "tmdb:342024",
-      "type": "series",
-      "name": "우리동네 플레이리스트",
-      "poster": "https://image.tmdb.org/t/p/w500/f374z4TXfubsx4ttazkLBmKmmoo.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:309709",
-      "type": "series",
-      "name": "SKZ VLOG",
-      "poster": "https://image.tmdb.org/t/p/w500/5iupIBw8WuNx4HjAYMkrnLGxFPE.jpg",
-      "description": "A vlog that shows Stray Kids’ daily life, behind-the-scenes moments, and personal experiences.",
-      "releaseInfo": "2020"
-    },
-    {
-      "id": "tmdb:337133",
-      "type": "series",
-      "name": "You Rain Down on Me",
-      "poster": "https://image.tmdb.org/t/p/w500/vVB6oa4EXIDlWyF7RP80MubNMxS.jpg",
-      "releaseInfo": "2026",
-      "background": "https://image.tmdb.org/t/p/w1280/iR3aO8XDK9FaqCVXt6GUirB4Mhi.jpg"
-    },
-    {
-      "id": "tmdb:328626",
-      "type": "series",
-      "name": "Second Plate",
-      "poster": "https://image.tmdb.org/t/p/w500/2gdkgBlJCw4UpubfH8g4wPzkXa.jpg",
-      "description": "Kang Yu Hyeon once dreamed of becoming a chef and entered culinary school with complete confidence in his abilities. However, after meeting his exceptionally talented junior, O Min Gyeom, he is forced to confront a level of skill he cannot surpass. Unable to come to terms with the gap between them, Yu Hyeon gives up on his dream and drops out of university.\n\nYears later, Yu Hyeon is living an ordinary life as a product developer at a food company. Just when he thinks the past is behind him, he reunites with Min Gyeom, who has become a renowned chef, when the two are assigned to collaborate on the development of a new product.\n\nAs old wounds resurface and lingering feelings refuse to fade, the reunion challenges both men to face the past they never truly left behind.",
-      "releaseInfo": "2026",
-      "background": "https://image.tmdb.org/t/p/w1280/dghCzVY5bKKeDhPmoM5nLUkYOTO.jpg"
-    },
-    {
-      "id": "tmdb:339715",
-      "type": "series",
-      "name": "The New Hire Is Too Hot to Handle",
-      "poster": "https://image.tmdb.org/t/p/w500/o5jKrw9lUteywWRdlfsLZfZ7AVG.jpg",
-      "releaseInfo": "2026",
-      "background": "https://image.tmdb.org/t/p/w1280/9vfZhIHpsbJd1rXAoLS1K1Aon1P.jpg"
-    },
-    {
-      "id": "tmdb:339711",
-      "type": "series",
-      "name": "Queen Never Cry",
-      "poster": "https://image.tmdb.org/t/p/w500/zxEjkc7xCxmkItfjfi9UW8nEeFH.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:341856",
-      "type": "series",
-      "name": "예보에 없던 그 녀석",
-      "poster": "https://image.tmdb.org/t/p/w500/2T8YFXHz64Ye2MRuiZA3XZWPFBp.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:341833",
-      "type": "series",
-      "name": "자랑할 개 있습니다",
-      "poster": "https://image.tmdb.org/t/p/w500/wPLwtzMSJRgcEIwkwuHseH5Dkz.jpg",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:307106",
       "type": "series",
       "name": "Between Steps",
@@ -415,14 +251,6 @@
       "description": "Minjae, a former swimmer, lost a leg to illness. Now a PhD student, he's built a quiet, controlled life, until Yujin, a master's student starting over after losing her way, throws it off balance. In a robotics lab, their romance turns fiery, bittersweet, and tender.",
       "releaseInfo": "2026",
       "background": "https://image.tmdb.org/t/p/w1280/wwSoLQrLyiXXUbRnZq1eWBbHaRR.jpg"
-    },
-    {
-      "id": "tmdb:335070",
-      "type": "series",
-      "name": "Training the Intern",
-      "poster": "https://image.tmdb.org/t/p/w500/hVZcf60NyqpNFM12M0LschscmQC.jpg",
-      "releaseInfo": "2026",
-      "background": "https://image.tmdb.org/t/p/w1280/p2CpvdUVSUa25YbsevxgjlHVXcV.jpg"
     },
     {
       "id": "tmdb:311648",
@@ -443,53 +271,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/4AK4wvNoBtqkpJ7oC3EZlYn96td.jpg"
     },
     {
-      "id": "tmdb:339293",
-      "type": "series",
-      "name": "Don't Mess with the Fired Genius",
-      "poster": "https://image.tmdb.org/t/p/w500/qMMtlfiacg9Z26oUEs9AXuq073t.jpg",
-      "releaseInfo": "2026",
-      "background": "https://image.tmdb.org/t/p/w1280/njaKdDmGzrw0wu7yMFeNsSQCo1U.jpg"
-    },
-    {
-      "id": "tmdb:339279",
-      "type": "series",
-      "name": "Medical Rebirth",
-      "poster": "https://image.tmdb.org/t/p/w500/o77Lw8Nzx6IzoKZcgcsSbhkTUXA.jpg",
-      "releaseInfo": "2026",
-      "background": "https://image.tmdb.org/t/p/w1280/2g1EkY8iwlPRnZBKMeQwrC3TPTv.jpg"
-    },
-    {
-      "id": "tmdb:341480",
-      "type": "series",
-      "name": "My Ex-Bias Problem",
-      "poster": "https://image.tmdb.org/t/p/w500/nOEWQsZhH8xK8CqIeX7hRptaWn6.jpg",
-      "description": "Your former idol is now your biggest headache?! He may have lost his fans, but could he win her heart back?",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:341199",
-      "type": "series",
-      "name": "지옥의 짬밥",
-      "poster": "https://image.tmdb.org/t/p/w500/jD3Jfp9qMTFUEj3bKdJkYvyWcBn.jpg",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:341059",
-      "type": "series",
-      "name": "Married the Driver, Got a Billionaire",
-      "poster": "https://image.tmdb.org/t/p/w500/mpPX4wZZnQXKGGGpSi30pPvrlMJ.jpg",
-      "description": "Yoon Ah-ri flees her wedding, believing her fiancé—the heir to the Hanmyeong Group—to be a monster, and mistakenly ends up in his car. Not recognizing him, she accepts his marriage proposal, and he poses as her chauffeur to take her to live with her grandparents in the countryside. When Ah-ri’s family tracks them down and attacks the elderly couple, the heir reveals his true identity to exact a grand revenge.",
-      "releaseInfo": "2026",
-      "background": "https://image.tmdb.org/t/p/w1280/oVoJ2shf0dXdDqOuBzw4Ewebzqg.jpg"
-    },
-    {
-      "id": "tmdb:341723",
-      "type": "series",
-      "name": "내 아내의 속사정",
-      "poster": "https://image.tmdb.org/t/p/w500/pITTBJZDB9q0E35VsVsAZjRRxxo.jpg",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:314939",
       "type": "series",
       "name": "A Love Other Than Yours",
@@ -506,15 +287,6 @@
       "description": "An actress and her twin brother slip through time – and swap bodies – to save their friend's life.",
       "releaseInfo": "2026",
       "background": "https://image.tmdb.org/t/p/w1280/jseW3HucgNjN2CwJa3MiOlF4xMO.jpg"
-    },
-    {
-      "id": "tmdb:337691",
-      "type": "series",
-      "name": "Teacher, It's Time to Pay Me Back",
-      "poster": "https://image.tmdb.org/t/p/w500/rXDEtw7xHYwjdNzYLGvPqbtN7KB.jpg",
-      "description": "An obsessively dominant man demands the debt be paid with his body—and the one caught in that trap is his former private tutor. Hae-in, a wealthy loan shark hiding madness behind an angelic face, and Tae-seok, a pretentious top student turned penniless overnight! Thus begins a dangerous cohabitation where fear and attraction blur.",
-      "releaseInfo": "2026",
-      "background": "https://image.tmdb.org/t/p/w1280/hoxTqiIwOjc7Ym0KK7nA3bPBSoc.jpg"
     },
     {
       "id": "tmdb:331516",
@@ -535,22 +307,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/gWedDgBsZkuOho2qe3q2sTQmbpO.jpg"
     },
     {
-      "id": "tmdb:340529",
-      "type": "series",
-      "name": "언니만 따라와",
-      "poster": "https://image.tmdb.org/t/p/w500/9OF4wzaCJGRj8RCp5ZeIbMkCHXN.jpg",
-      "releaseInfo": "2026",
-      "background": "https://image.tmdb.org/t/p/w1280/k9MgmqI3SiaJw3NBVxiSCAhlaxr.jpg"
-    },
-    {
-      "id": "tmdb:336523",
-      "type": "series",
-      "name": "Geumgyul 1 : Mean Girls on the Green",
-      "poster": "https://image.tmdb.org/t/p/w500/IzgXsgKfwMa5nKHZag1sSbhXB4.jpg",
-      "description": "Geumgyul meets a businessman and golf digger at a VIP country club and aims to start a new life.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:332528",
       "type": "series",
       "name": "Rule 101",
@@ -560,62 +316,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/qOAOx0PHv9X6drsa2b0YG7BWGol.jpg"
     },
     {
-      "id": "tmdb:338744",
-      "type": "series",
-      "name": "The Rookie Cop is a Black Ops Legend",
-      "poster": "https://image.tmdb.org/t/p/w500/dvHGctTl0IxiRbKU6mE8z0TK5GC.jpg",
-      "description": "After his twin's suicide attempt, agent Taeyun acts as him at the police academy. Seoyun doubts him.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:337933",
-      "type": "series",
-      "name": "십오야 골든벨",
-      "poster": "https://image.tmdb.org/t/p/w500/8Hsx16fFOo9Ym41PpNwybQgZZNM.jpg",
-      "releaseInfo": "2026",
-      "background": "https://image.tmdb.org/t/p/w1280/rFsNQBBOOKvXjlJ4lUYTd41jg8.jpg"
-    },
-    {
-      "id": "tmdb:342825",
-      "type": "series",
-      "name": "The Prince's Night",
-      "poster": "https://image.tmdb.org/t/p/w500/7UbOjzWhONVBeNX3kQjWSnDWG8j.jpg",
-      "description": "In The Prince's Night, Crown Prince Lee Hyun is tormented by nightly nightmares and trusts no one. His father has called upon physicians and shamans and tried medicinal herbs, but nothing works. They believe his nightmares are connected to his past life, while his sensitive qi only makes them worse.\n\nThen a minister finds Yeon-seo, a low-ranking female physician who has entered the palace to save her imprisoned father. Knowing why she has come, he gives her a dangerous task: cure the Crown Prince. He believes her touch may succeed where every other treatment has failed.\n\nAs their secret meetings continue, the guarded prince and determined physician begin to lower their defenses. Treatment turns into romance, but his attempts to protect her only bring more trouble. Lady Ye-hee, the future Crown Princess, sees Yeon-seo as a threat to her position and refuses to stand aside. What began as a chance to save her father draws Yeon-seo into a forbidden love she can no longer escape.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:332237",
-      "type": "series",
-      "name": "Hello, Stranger",
-      "poster": "https://image.tmdb.org/t/p/w500/kvVVp2SywAYLXexEDaDj7YdNgyV.jpg",
-      "releaseInfo": "2026",
-      "background": "https://image.tmdb.org/t/p/w1280/obU92bcCqBKbso9VR0XtEDXNuM9.jpg"
-    },
-    {
-      "id": "tmdb:343964",
-      "type": "series",
-      "name": "Her Stories: One More Glance at You",
-      "poster": "https://image.tmdb.org/t/p/w500/jRPcR1RNLPe2tGNBkBcTIT7gsHY.jpg",
-      "description": "Some glances linger just a little longer than expected. From strangers to growing closer, from fleeting glances to the first stirrings of affection. Three girls meet, and ordinary moments begin to hold unexpected possibilities.\n\nThere's no single right answer when it comes to the heart. Perhaps it all begins with just one more glance at you.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:320953",
-      "type": "series",
-      "name": "Wild Eyes: The Woman of the Prince",
-      "poster": "https://image.tmdb.org/t/p/w500/g9HZ9iUcFJgCcVg6wfCI0MwBfwk.jpg",
-      "description": "A palace romance between Crown Prince Lee Hyeon, who is confined to the Western Palace after being defeated in a power struggle, and Eun-woo, an assassin who infiltrates the palace disguised as a court lady to assassinate him.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:337993",
-      "type": "series",
-      "name": "The Villainess Turns the Hourglass",
-      "poster": "https://image.tmdb.org/t/p/w500/zaGi8kNkaEtAtobfrTVIF5Z72Ev.jpg",
-      "description": "At the moment of her death, Ha-eun is sent back nine years. Armed with an hourglass that turns back time and her memories of the future, she begins her revenge on the chaebol family that killed her.",
-      "releaseInfo": "2026"
-    },
-    {
       "id": "tmdb:322723",
       "type": "series",
       "name": "Boy, with Caution",
@@ -623,31 +323,6 @@
       "description": "A disgraced teacher finds comfort in an anonymous chat partner, unaware the troubled student behind the messages is growing closer to him.",
       "releaseInfo": "2026",
       "background": "https://image.tmdb.org/t/p/w1280/AnaPwTBGbjHcqlQXB7G29GRbiL8.jpg"
-    },
-    {
-      "id": "tmdb:339502",
-      "type": "series",
-      "name": "Don't Call Me President in Bed",
-      "poster": "https://image.tmdb.org/t/p/w500/1CWoShnIZymZhD9xPc43bZWRDxD.jpg",
-      "description": "A secretary who has been in love with the chairman of a conglomerate for three years. I have hidden my feelings due to the insurmountable difference in status. The moment I received the diagnosis that I was terminally ill, I decided not to hesitate any longer.",
-      "releaseInfo": "2026",
-      "background": "https://image.tmdb.org/t/p/w1280/tepfuvW67rtOZxhD5OnWTyDIiR.jpg"
-    },
-    {
-      "id": "tmdb:335555",
-      "type": "series",
-      "name": "Red Maid",
-      "poster": "https://image.tmdb.org/t/p/w500/7RyvKsXeSlS9ORvi5tUaqMCC8VH.jpg",
-      "description": "The young heiress of Hanmin Group, and Riha, who becomes her maid.",
-      "releaseInfo": "2026"
-    },
-    {
-      "id": "tmdb:339429",
-      "type": "series",
-      "name": "2026 NINGNING B-day PARTY ['02/ECHOES]",
-      "poster": "https://image.tmdb.org/t/p/w500/b3wBeORVo7cTMUB7uJo47HLbJ2Q.jpg",
-      "releaseInfo": "2026",
-      "background": "https://image.tmdb.org/t/p/w1280/fQT5YU57ttftKlcJkaNLCLsWNRp.jpg"
     }
   ]
 }

@@ -91,6 +91,15 @@
       "background": "https://image.tmdb.org/t/p/w1280/gWedDgBsZkuOho2qe3q2sTQmbpO.jpg"
     },
     {
+      "id": "tmdb:243761",
+      "type": "series",
+      "name": "Good Partner",
+      "poster": "https://image.tmdb.org/t/p/w500/5I9RHQXYhEF0bLP5Waal6iQfnWq.jpg",
+      "description": "Cha Eun-kyung, a 17-year veteran divorce lawyer, faces a personal crisis when her own marriage is threatened while working alongside rookie lawyer Han Yu-ri, whose differing values lead to tension as they navigate their complex cases at Law Firm Daejung.",
+      "releaseInfo": "2024",
+      "background": "https://image.tmdb.org/t/p/w1280/tNHTruWAXAEaoqgCnD3Jv5xUmzx.jpg"
+    },
+    {
       "id": "tmdb:296206",
       "type": "series",
       "name": "Agent Kim Reactivated",
@@ -107,6 +116,15 @@
       "description": "In 21st-century Korea under a constitutional monarchy, a chaebol heiress with everything but status tries to take control of her future after crossing paths with a lonely prince with nothing but his title. Together, bound by a contract marriage, they begin a class-defying romance to rewrite destiny.",
       "releaseInfo": "2026",
       "background": "https://image.tmdb.org/t/p/w1280/6ekykPwvAywJRjFEnUoCFWTO9O3.jpg"
+    },
+    {
+      "id": "tmdb:305551",
+      "type": "series",
+      "name": "Merry Berry Love",
+      "poster": "https://image.tmdb.org/t/p/w500/aOz2lRcVTkYZpz1dGIGtJsirvsu.jpg",
+      "description": "When star Korean spatial designer Lee Yubin loses everything, he heads off to a Japanese island. There, he meets Karin, a resilient strawberry farmer. Hailing from different worlds, their lives collide in a big misunderstanding. Buckle up for \"Merry Berry Love,\" a sweet and sour Korea-Japan rom-com.",
+      "releaseInfo": "2026",
+      "background": "https://image.tmdb.org/t/p/w1280/vPDVee1j6w0hJ2xMJ2bU5HVBA0Z.jpg"
     },
     {
       "id": "tmdb:289423",
@@ -161,6 +179,15 @@
       "description": "The emotions of a celebrity and her interpreter get lost in translation as they travel the world filming a TV show. Will love find its own language?",
       "releaseInfo": "2026",
       "background": "https://image.tmdb.org/t/p/w1280/svnZYhAboLrwHEtkKRm2mIdjocB.jpg"
+    },
+    {
+      "id": "tmdb:226102",
+      "type": "series",
+      "name": "Crash",
+      "poster": "https://image.tmdb.org/t/p/w500/7PbecqJmo620ngl4X3hW0Ht6WVI.jpg",
+      "description": "A drama about Cha Yeon-ho, a reasonable individualist from KAIST, and Min So-hee, a traffic investigation ace with cool judgment and warm sensitivity at the Traffic Crime Investigation (TCI).",
+      "releaseInfo": "2024",
+      "background": "https://image.tmdb.org/t/p/w1280/4wZZ8CGEsjXaKt5TosiFqbaPymD.jpg"
     },
     {
       "id": "tmdb:231280",
@@ -433,15 +460,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/stJcZWrpfT2DjY0K261Q2FpxUkS.jpg"
     },
     {
-      "id": "tmdb:259288",
-      "type": "series",
-      "name": "Friendly Rivalry",
-      "poster": "https://image.tmdb.org/t/p/w500/qBQl7x6qSqeuYdgq7rkctm1L4gW.jpg",
-      "description": "A high-teen mystery thriller about a close relationship between teenage girls in a harsher survival competition than entrance examinations.",
-      "releaseInfo": "2025",
-      "background": "https://image.tmdb.org/t/p/w1280/z1MKvQJVVMbt1svoV3zjh6cRUTv.jpg"
-    },
-    {
       "id": "tmdb:223326",
       "type": "series",
       "name": "Tempest",
@@ -476,15 +494,6 @@
       "description": "Ten years after discovering her murdered uncle, Ena and Detective Hansaem must cooperate to stop a series of similar murders - each linked by strange puzzle pieces.",
       "releaseInfo": "2025",
       "background": "https://image.tmdb.org/t/p/w1280/6OfitF3ifOJmlglcixB3ixnNydW.jpg"
-    },
-    {
-      "id": "tmdb:212957",
-      "type": "series",
-      "name": "Shark: The Storm",
-      "poster": "https://image.tmdb.org/t/p/w500/iG7BrHe92jVFNAHMsFxsvBA9NL8.jpg",
-      "description": "An action noir about the life of Cha Woo-sol, who was born again after meeting martial arts champion Jeong Do-hyeon in a juvenile prison.",
-      "releaseInfo": "2025",
-      "background": "https://image.tmdb.org/t/p/w1280/95WN7H6jyzpvZ6UOojrfocKNMuK.jpg"
     },
     {
       "id": "tmdb:273977",
@@ -881,15 +890,6 @@
       "description": "When a long-missing heir returns with lost memories, love and suspicion entwine. Is he truly Hongrang, or a stranger disturbing hearts and family ties?",
       "releaseInfo": "2025",
       "background": "https://image.tmdb.org/t/p/w1280/mrofWp3zypeH2Et5YuvwfMFe0ZK.jpg"
-    },
-    {
-      "id": "tmdb:317277",
-      "type": "series",
-      "name": "Seoul Trip",
-      "poster": "https://image.tmdb.org/t/p/w500/aiuNqdvxjyAqhJD3OpY16xgyKFO.jpg",
-      "description": "Mistaking a local for a pickpocket in Seoul, a stranded tourist chases him home and gets welcomed inside as an expected app guest.",
-      "releaseInfo": "2026",
-      "background": "https://image.tmdb.org/t/p/w1280/AvYanSl2uJQNsP1H4be3cv3nNjv.jpg"
     },
     {
       "id": "tmdb:271309",
